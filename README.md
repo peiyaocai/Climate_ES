@@ -3,4 +3,4 @@ The Replication Codes for the Paper "Characterizing Temperature and Precipitatio
 
 The `Main_Results.R` reproduces Figures 3--12 in the main manuscript.
 
-The 'hac_qr_fn.R' estimates the HAC-type covariance matrix estimators introduced in Galvao and Yoon (2024).
+The `hac_qr_fn.R` estimates the HAC-type covariance matrix estimators introduced in Galvao and Yoon (2024).
